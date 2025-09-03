@@ -1,0 +1,129 @@
+<mxfile host="65bd71144e">
+    <diagram id="k7-22GTCkQkFjuce5M5d" name="Page-1">
+        <mxGraphModel dx="1761" dy="1320" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="900" background="#FFFFFF" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="2" value="Layer 1 - Diagram" parent="0"/>
+                <mxCell id="3" value="Layer 2 - Annotations" parent="0"/>
+                <mxCell id="4" value="Layer 3 - Legend" parent="0"/>
+                <mxCell id="80" style="edgeStyle=none;html=1;strokeWidth=3;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" edge="1" parent="4">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="770" y="305" as="targetPoint"/>
+                        <mxPoint x="350" y="305" as="sourcePoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="19" value="" style="image;aspect=fixed;perimeter=ellipsePerimeter;html=1;align=center;shadow=0;dashed=0;spacingTop=3;image=img/lib/active_directory/internet_globe.svg;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" vertex="1" parent="4">
+                    <mxGeometry x="290" y="280" width="50" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="20" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;Internet&lt;/font&gt;" style="text;strokeColor=none;fillColor=none;html=1;fontSize=24;fontStyle=1;verticalAlign=middle;align=center;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" vertex="1" parent="4">
+                    <mxGeometry x="260" y="220" width="100" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="22" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" vertex="1" parent="4">
+                    <mxGeometry x="250" y="380" width="1130" height="1027.5" as="geometry"/>
+                </mxCell>
+                <mxCell id="70" value="" style="shape=flexArrow;endArrow=classic;html=1;fillColor=#ffcd28;strokeColor=#d79b00;width=12;endSize=12.33;gradientColor=#ffa500;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" edge="1" parent="4">
+                    <mxGeometry width="50" height="50" relative="1" as="geometry">
+                        <mxPoint x="855" y="1429.56" as="sourcePoint"/>
+                        <mxPoint x="855" y="1500" as="targetPoint"/>
+                        <Array as="points">
+                            <mxPoint x="855" y="1429.56"/>
+                            <mxPoint x="855" y="1439.56"/>
+                            <mxPoint x="855" y="1449.56"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="72" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;Manual Steps&amp;nbsp;&lt;/font&gt;" style="fillColor=#fa6800;strokeColor=#C73500;html=1;fontSize=11;fontStyle=0;align=left;fontColor=#000000;fontStyle=1;fontSize=11;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" vertex="1" parent="4">
+                    <mxGeometry x="250" y="1500" width="280" height="27.5" as="geometry"/>
+                </mxCell>
+                <mxCell id="73" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;Proctor Launches/fixes Java secure exam broswers Deplyments via CMD scripts, no central codebase&amp;nbsp;&lt;/font&gt;" style="rounded=1;arcSize=9;fillColor=#bac8d3;align=left;spacingLeft=5;strokeColor=#23445d;html=1;strokeWidth=2;fontSize=12;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" vertex="1" parent="4">
+                    <mxGeometry x="250" y="1537.5" width="1120" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="75" value="&lt;b&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;Office LAN 192.168.x.0/24&lt;/font&gt;&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" vertex="1" parent="4">
+                    <mxGeometry x="690" y="450" width="260" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="76" value="&lt;font style=&quot;font-size: 24px;&quot;&gt;&lt;b&gt;SAO PAULO HQ (Current)&lt;/b&gt;&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fillColor=#dae8fc;strokeColor=#6c8ebf;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" vertex="1" parent="4">
+                    <mxGeometry x="618.3" y="91" width="405" height="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="77" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" vertex="1" parent="4">
+                    <mxGeometry x="280" y="480" width="1070" height="880" as="geometry"/>
+                </mxCell>
+                <mxCell id="28" value="" style="image;html=1;image=img/lib/clip_art/networking/Switch_128x128.png;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" vertex="1" parent="4">
+                    <mxGeometry x="435" y="527.5" width="80" height="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="29" value="" style="image;html=1;image=img/lib/clip_art/networking/Switch_128x128.png;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" vertex="1" parent="4">
+                    <mxGeometry x="795" y="527.5" width="80" height="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="30" value="" style="image;html=1;image=img/lib/clip_art/networking/Switch_128x128.png;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" vertex="1" parent="4">
+                    <mxGeometry x="1135" y="527.5" width="80" height="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="35" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;TP - Link Switch #1&lt;/font&gt;&lt;/h1&gt;" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;align=center;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" vertex="1" parent="4">
+                    <mxGeometry x="395" y="497.5" width="140" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="37" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;&lt;b&gt;TP - Link Switch #2&lt;/b&gt;&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" vertex="1" parent="4">
+                    <mxGeometry x="755" y="502.5" width="160" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="39" value="&lt;b&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;TP - Link Switch #3&lt;/font&gt;&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" vertex="1" parent="4">
+                    <mxGeometry x="1087.1" y="502.5" width="150" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="40" value="" style="verticalLabelPosition=bottom;sketch=0;aspect=fixed;html=1;verticalAlign=top;strokeColor=none;align=center;outlineConnect=0;shape=mxgraph.citrix.desktop;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" vertex="1" parent="4">
+                    <mxGeometry x="805" y="687.5" width="89" height="98" as="geometry"/>
+                </mxCell>
+                <mxCell id="48" value="" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.annotation_2;align=left;labelPosition=right;pointerEvents=1;rotation=-90;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" vertex="1" parent="4">
+                    <mxGeometry x="818.75" y="250" width="50" height="715" as="geometry"/>
+                </mxCell>
+                <mxCell id="50" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;Lenovo M90 Desktops (x30)&lt;br&gt;Group of PC across all switches&lt;/font&gt;&amp;nbsp;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" vertex="1" parent="4">
+                    <mxGeometry x="749" y="647.5" width="216" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="54" value="" style="sketch=0;pointerEvents=1;shadow=0;dashed=0;html=1;strokeColor=none;fillColor=#005F4B;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.veeam2.esxi_hyper_v_host;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" vertex="1" parent="4">
+                    <mxGeometry x="816" y="898.5" width="82" height="79" as="geometry"/>
+                </mxCell>
+                <mxCell id="55" value="" style="image;sketch=0;aspect=fixed;html=1;points=[];align=center;fontSize=12;image=img/lib/mscae/VM_Linux.svg;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" vertex="1" parent="4">
+                    <mxGeometry x="644.9599999999999" y="1077.5" width="76.09" height="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="56" value="" style="image;sketch=0;aspect=fixed;html=1;points=[];align=center;fontSize=12;image=img/lib/mscae/VirtualMachineWindows.svg;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" vertex="1" parent="4">
+                    <mxGeometry x="1011.0099999999998" y="1077.5" width="76.09" height="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="57" value="&lt;b&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;VMware ESXi / vCenter&lt;/font&gt;&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" vertex="1" parent="4">
+                    <mxGeometry x="755" y="847.5" width="211.62" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="58" value="App VM (Linux)" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" vertex="1" parent="4">
+                    <mxGeometry x="641.01" y="1037.5" width="80.04" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="59" value="App VM (win16)" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" vertex="1" parent="4">
+                    <mxGeometry x="1019.05" y="1037.5" width="60" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="61" value="" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.annotation_2;align=left;labelPosition=right;pointerEvents=1;rotation=90;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" vertex="1" parent="4">
+                    <mxGeometry x="837" y="822.5" width="50" height="370" as="geometry"/>
+                </mxCell>
+                <mxCell id="62" value="" style="image;aspect=fixed;html=1;points=[];align=center;fontSize=12;image=img/lib/azure2/azure_stack/Infrastructure_Backup.svg;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" vertex="1" parent="4">
+                    <mxGeometry x="838" y="1260" width="60" height="69" as="geometry"/>
+                </mxCell>
+                <mxCell id="63" value="&lt;b&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;On-prem Backups&lt;/font&gt;&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" vertex="1" parent="4">
+                    <mxGeometry x="782" y="1210" width="160" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="83" value="" style="edgeStyle=none;html=1;strokeWidth=3;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" edge="1" parent="4">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="820" y="330" as="sourcePoint"/>
+                        <mxPoint x="820" y="370" as="targetPoint"/>
+                        <Array as="points">
+                            <mxPoint x="820" y="350"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="85" value="" style="image;html=1;image=img/lib/clip_art/networking/Router_Icon_128x128.png;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" vertex="1" parent="4">
+                    <mxGeometry x="775" y="285" width="80" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="86" value="&lt;b&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;Basic Router (no VPN / no firewall)&lt;/font&gt;&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" vertex="1" parent="4">
+                    <mxGeometry x="721.05" y="240" width="199.5" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="91" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" vertex="1" parent="4">
+                    <mxGeometry x="250" y="1620" width="490" height="130" as="geometry"/>
+                </mxCell>
+                <mxCell id="93" value="&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); font-size: 16px;&quot;&gt;LEGEND:&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;— &lt;/font&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 153, 51));&quot;&gt;Solid line&lt;/font&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt; = Network connection&lt;/font&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;— &lt;/font&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 153, 51));&quot;&gt;Orange arrow&lt;/font&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt; = Manual step&lt;/font&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255)); font-size: 16px;&quot;&gt;— Icons = Physical/virtual resources&lt;/font&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" vertex="1" parent="4">
+                    <mxGeometry x="260" y="1640" width="400" height="120" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
